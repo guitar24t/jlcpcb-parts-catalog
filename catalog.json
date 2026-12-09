@@ -1,10 +1,10 @@
 {
-  "asset": "catalog-20261208T165604Z.sqlite3.gz",
-  "created": 1796748964,
+  "asset": "catalog-20261209T190933Z.sqlite3.gz",
+  "created": 1796843373,
   "format": 1,
-  "in_stock": 749712,
-  "parts": 771493,
-  "sha256": "3de1a8f7920cfec9d8c647a926eedf0974f5ecceb1431d53508dbf78ad893435",
-  "size": 82917491,
-  "unpacked": 578719744
+  "in_stock": 750661,
+  "parts": 772349,
+  "sha256": "6ba646aee054ce5631226b47f077ed51c3784e05e9edfecef6d65eba9b5ea0b6",
+  "size": 82979739,
+  "unpacked": 579502080
 }
